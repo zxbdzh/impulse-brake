@@ -10,7 +10,7 @@
 
 A lightweight skill and hooks for developers who start fast, change direction, and want to finish what they started.
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-3da639?style=flat-square)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-3da639?style=flat-square)](LICENSE)
 [![test](https://github.com/zxbdzh/impulse-brake/actions/workflows/test.yml/badge.svg)](https://github.com/zxbdzh/impulse-brake/actions/workflows/test.yml)
 [![GitHub stars](https://img.shields.io/github/stars/zxbdzh/impulse-brake?style=flat-square&color=f5c518)](https://github.com/zxbdzh/impulse-brake/stargazers)
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-d97757?style=flat-square)](#claude-code)
@@ -256,7 +256,7 @@ impulse-brake/
 
 ## License
 
-[MIT](LICENSE) © zxbdzh
+[MITNC-1.0](LICENSE) © zxbdzh
 
 <div align='center'>
 <sub>Finish the project you started. Change direction deliberately.</sub>

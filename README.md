@@ -10,7 +10,7 @@
 
 一个给「想法多、动手快、也容易中途推翻重来」的人写的刹车。
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-3da639?style=flat-square)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-3da639?style=flat-square)](LICENSE)
 [![test](https://github.com/zxbdzh/impulse-brake/actions/workflows/test.yml/badge.svg)](https://github.com/zxbdzh/impulse-brake/actions/workflows/test.yml)
 [![GitHub stars](https://img.shields.io/github/stars/zxbdzh/impulse-brake?style=flat-square&color=f5c518)](https://github.com/zxbdzh/impulse-brake/stargazers)
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-d97757?style=flat-square)](https://github.com/zxbdzh/impulse-brake)
@@ -242,7 +242,7 @@ npm test    # hooks 15 项 + middleware 11 项
 
 ## 许可
 
-[MIT](LICENSE) © zxbdzh
+[MITNC-1.0](LICENSE) © zxbdzh
 
 <div align="center">
 <sub>如果你也有「想法一堆、落地为零」的时刻，这个仓库就是为你写的。</sub>
