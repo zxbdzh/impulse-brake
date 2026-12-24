@@ -13,10 +13,12 @@
 [![License: MITNC-1.0](https://img.shields.io/badge/license-MITNC--1.0-3da639?style=flat-square)](LICENSE)
 [![test](https://github.com/zxbdzh/impulse-brake/actions/workflows/test.yml/badge.svg)](https://github.com/zxbdzh/impulse-brake/actions/workflows/test.yml)
 [![GitHub stars](https://img.shields.io/github/stars/zxbdzh/impulse-brake?style=flat-square&color=f5c518)](https://github.com/zxbdzh/impulse-brake/stargazers)
-[![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-d97757?style=flat-square)](https://github.com/zxbdzh/impulse-brake)
-[![Codex plugin](https://img.shields.io/badge/Codex-plugin-10a37f?style=flat-square)](https://github.com/zxbdzh/impulse-brake)
-[![pi package](https://img.shields.io/badge/pi-package-8a7fe8?style=flat-square)](https://github.com/zxbdzh/impulse-brake)
-[![DSH](https://img.shields.io/badge/DSH-skill%20%2B%20inject-2f81f7?style=flat-square)](https://github.com/zxbdzh/impulse-brake)
+[![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-d97757?style=flat-square)](#-claude-code)
+[![Codex plugin](https://img.shields.io/badge/Codex-plugin-10a37f?style=flat-square)](#-codex)
+[![pi package](https://img.shields.io/badge/pi-package-8a7fe8?style=flat-square)](#-pi)
+[![DSH](https://img.shields.io/badge/DSH-skill%20%2B%20inject-2f81f7?style=flat-square)](#-dsh)
+
+[看例子](#30-秒看懂) · [安装](#安装) · [支持情况](#支持情况) · [常见问题](#常见问题) · [贡献](#贡献)
 
 </div>
 
@@ -234,7 +236,32 @@ npm test    # hooks 15 项 + middleware 11 项
 
 **确需执行一条被拦的命令，由你审查后在终端手动执行。** PreToolUse 没有口令放行；再让模型执行相同命令仍会被拦。
 
+## 常见问题
+
+<details>
+<summary>只装了技能，能拦住命令吗？</summary>
+
+不能。技能负责讨论取舍，真正拦命令需要客户端支持并启用工具 Hook。Pi 只有技能，DSH 只注入提醒。
+
+</details>
+
+<details>
+<summary>为什么英文提示没有触发？</summary>
+
+默认触发词是中文。想试提醒，可以问「我们要不要全部重写？先讨论，不执行。」没有提醒不代表命令安全。
+
+</details>
+
+<details>
+<summary>怎样反馈误触发？</summary>
+
+用虚构的一句话说明当时的意图、客户端和触发层，区分「模型给了建议」和「工具拒绝执行」。不要为收集证据重跑危险命令。
+
+</details>
+
 ## 贡献
+
+[反馈问题](https://github.com/zxbdzh/impulse-brake/issues/new?template=bug_report.yml) · [提出建议](https://github.com/zxbdzh/impulse-brake/issues/new?template=feature_request.yml) · [贡献指南](CONTRIBUTING.md)
 
 - 新的触发词 / 更准的拦截规则，改 `hooks/lib.mjs` 的数组，顺手补 `hooks/test.mjs`
 - 接别的客户端 hook，放 `hooks/` 下，注明 stdin/stdout 契约

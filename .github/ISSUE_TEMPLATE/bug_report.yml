@@ -1,0 +1,27 @@
+name: "反馈问题 / Bug"
+description: "报告 impulse-brake 的异常行为 / Report unexpected behavior"
+body:
+  - type: markdown
+    attributes:
+      value: "公开内容 / Public · 请勿贴私人对话、真实命令或密钥。 / Do not paste private chats, live commands or secrets."
+  - type: input
+    id: environment
+    attributes:
+      label: "版本与环境 / Environment"
+      description: "客户端、版本、接入方式 / Client, version and integration"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: "复现步骤 / Steps to reproduce"
+      description: "提供虚构提示，说明是提示词提醒、工具拦截还是中间件。 / Synthetic prompt and layer: reminder, hook or middleware."
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: "预期和实际结果 / Expected vs. actual"
+      description: "哪一步开始不同？如有报错，只摘录脱敏后的关键一行。 / Where did it diverge? Quote only a redacted error line."
+    validations:
+      required: true

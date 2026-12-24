@@ -22,7 +22,7 @@ A lightweight skill and hooks for developers who start fast, change direction, a
 
 > **Language support:** This README is in English; the bundled skill, reminders, and default prompt triggers are currently in Chinese. An English prompt such as “rewrite everything” does **not** trigger the keyword hook by default. Command checks match command syntax, not your conversation language.
 
-[AI install](#let-your-ai-install-it) · [Demo](#a-30-second-example) · [Install](#install) · [Support](#support-matrix) · [Protocol](#the-brake-protocol) · [Limitations](#known-limitations) · [Disable](#disable-or-uninstall)
+[AI install](#let-your-ai-install-it) · [Demo](#a-30-second-example) · [Install](#install) · [Support](#support-matrix) · [Protocol](#the-brake-protocol) · [Limitations](#known-limitations) · [Disable](#disable-or-uninstall) · [FAQ](#faq)
 
 ## Let your AI install it
 
@@ -248,7 +248,32 @@ impulse-brake/
 └── middleware/            Optional magpie gateway integration
 ```
 
+## FAQ
+
+<details>
+<summary>Will installing the skill block a shell command?</summary>
+
+No. The skill guides the conversation. Only a supported, enabled tool hook can stop a matching command. Pi uses the skill; DSH injects a reminder.
+
+</details>
+
+<details>
+<summary>Why didn’t an English request trigger a reminder?</summary>
+
+The built-in trigger phrases are Chinese. For a harmless check, ask “我们要不要全部重写？先讨论，不执行。” A missed reminder does not prove a command is safe.
+
+</details>
+
+<details>
+<summary>How can I report a false positive safely?</summary>
+
+Describe a fictional prompt, your client and the layer that responded. Say whether you saw a suggestion or a tool refusal. Do not rerun a destructive command to collect evidence.
+
+</details>
+
 ## Contributing
+
+[Report a bug](https://github.com/zxbdzh/impulse-brake/issues/new?template=bug_report.yml) · [Request a feature](https://github.com/zxbdzh/impulse-brake/issues/new?template=feature_request.yml) · [Contributing](CONTRIBUTING.md)
 
 - For trigger words or command patterns, edit `hooks/lib.mjs` and add cases to `hooks/test.mjs`. Keep middleware rules and tests consistent when the same change applies there.
 - Put new client hook adapters under `hooks/` and document their stdin/stdout contract.
